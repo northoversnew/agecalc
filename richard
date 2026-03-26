@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h2>Birth Year Finder</h2>
+    <input type="number" id="age" placeholder="Enter Age">
+    <button onclick="getYear()">Find Year</button>
+    <p id="result"></p>
+
+    <script>
+        function getYear() {
+            let age = document.getElementById("age").value;
+            let currentYear = new Date().getFullYear();
+            let birthYear = currentYear - age;
+            document.getElementById("result").innerHTML = "Approx. Birth Year: " + birthYear;
+        }
+    </script>
+</body>
+</html>
